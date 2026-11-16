@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="Singleplayer Roleplay" width="600"></p>
+
 # SP-RP 1.0.5
 This is the gamemode that evolved from the SOLS gamemode I wrote in 2019, up until when it turned into GTA-C, and then late 2024 turned into what is SP-RP.
 
